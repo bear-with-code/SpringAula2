@@ -1,0 +1,39 @@
+### Listar produtos
+GET http://localhost:8080/produtos
+
+### Cadastrar produtos
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "shit",
+  "preco": 350.1
+}
+
+### Alterando Produtos
+PUT http://localhost:8080/produtos/1
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Boneca BabyLife"
+}
+
+### Deletando Produtos
+DELETE http://localhost:8080/produtos/4
+
+### Filtrar produtos
+GET http://localhost:8080/produtos/filtro-nome?nome=Processador
+
+### Filtrar preco
+GET http://localhost:8080/produtos/filtro-preco?valor=350
+
+### Filtrar produtos por id
+GET http://localhost:8080/produtos/1
+
+### Filtrar produtos por id
+GET http://localhost:8080/produtos/100
+
+### Deletar tudo
+DELETE http://localhost:8080/produtos

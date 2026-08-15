@@ -1,0 +1,81 @@
+### Ex 1
+### a)
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Memória DDR4 4GB",
+  "preco": 400
+}
+
+### b)
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Memória DDR4 8GB",
+  "preco": 600
+}
+
+### c)
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Processador AMD",
+  "preco": 3400
+}
+
+### d)
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Gabinete",
+  "preco": 80
+}
+
+### e)
+POST http://localhost:8080/produtos
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Placa de vídeo",
+  "preco": 1100
+}
+
+### Ex 2
+### a)
+PATCH http://localhost:8080/produtos/1
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Memória DDR4 4GB",
+  "preco": 450
+}
+
+### b)
+PATCH http://localhost:8080/produtos/3
+Content-type: application/json
+Accept: application/json
+
+{
+  "nome": "Processador AMD Ryzen 7",
+  "preco": 3400
+}
+
+### Ex 3
+GET http://localhost:8080/produtos/filtro-preco?valor=800
+
+### Ex 4
+### a)
+DELETE http://localhost:8080/produtos/4
+
+### b)
+DELETE http://localhost:8080/produtos/5
